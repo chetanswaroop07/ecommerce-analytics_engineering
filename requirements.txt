@@ -1,0 +1,9 @@
+ipykernel
+pandas
+numpy
+kaggle
+dbt-core
+dbt-duckdb
+duckdb
+dotenv
+utils

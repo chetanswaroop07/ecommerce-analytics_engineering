@@ -1,0 +1,23 @@
+# ===== dbt =====
+target/
+dbt_packages/
+logs/
+profiles.yml
+
+# ===== Python =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ===== Data / secrets =====
+*.db
+*.env
+.env
+*.csv
+*.parquet
+*.json
+
+# ===== OS =====
+.DS_Store

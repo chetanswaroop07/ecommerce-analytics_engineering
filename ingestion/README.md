@@ -1,0 +1,1 @@
+The ingestion layer is built in Python and is responsible only for extracting raw CSV/API data, validating schemas, adding ingestion metadata, and loading data into append-only raw warehouse tables. All business transformations are handled downstream using dbt.
