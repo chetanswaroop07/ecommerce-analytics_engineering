@@ -13,3 +13,6 @@ Try running the following commands:
 - Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
 - Find [dbt events](https://events.getdbt.com) near you
 - Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+
+### Objective of the project:
+The dbt project follows a layered modeling approach with extract models for raw data standardization, transform models for reusable business logic, and load models for analytics-ready fact and dimension tables.
