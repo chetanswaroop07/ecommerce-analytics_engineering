@@ -1,0 +1,58 @@
+models:
+  - name: ext_orders
+    description: "Raw data representing the orders placed by the customers"
+    columns:
+      - name: order_id
+        description: '{{doc("order_id")}}'
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        description: '{{doc("customer_id")}}'
+        data_tests:
+          - not_null
+      - name: order_number
+        description: '{{doc("order_number")}}'
+      - name: order_dow
+        description: '{{doc("order_dow")}}'
+      - name: order_hour_of_day
+        description: '{{doc("order_hour_of_day")}}'
+      - name: days_since_prior_order
+        description: '{{doc("days_since_prior_order")}}'
+
+  - name: ext_products
+    description: "Raw data representing the products information"
+    columns:
+      - name: product_id
+        description: '{{doc("product_id")}}'
+        data_tests:
+          - unique
+          - not_null
+      - name: product_name
+        description: '{{doc("product_name")}}'
+      - name: aisle_id
+        description: '{{doc("aisle_id")}}'
+      - name: department_id
+        description: '{{doc("department_id")}}'
+
+  - name: ext_aisles
+    description: "Raw data representing the aisles information"
+    columns:
+      - name: aisle_id
+        description: '{{doc("aisle_id")}}'
+        data_tests:
+          - unique
+          - not_null
+      - name: aisle
+        description: '{{doc("aisle")}}'
+
+  - name: ext_departments
+    description: "Raw data representing the departments information"
+    columns:
+      - name: department_id
+        description: '{{doc("department_id")}}'
+        data_tests:
+          - unique
+          - not_null
+      - name: department
+        description: '{{doc("department")}}'
